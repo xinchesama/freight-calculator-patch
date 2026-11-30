@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.xlsx
+*.xls
+dist/
+build/
+vendor/
+.venv/
