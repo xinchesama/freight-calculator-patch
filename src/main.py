@@ -1,8 +1,8 @@
 """运费计算器（修复版）桌面启动入口示例（脱敏公开版）。
 
 说明：
-- 本仓库不包含第三方原始专有字节码（freight_core.pyc / freight_gui.pyc）。
-- 实际使用时需自行提供原程序的字节码目录（通过环境变量 FREIGHT_VENDOR_DIR 指定，默认 ./vendor）。
+- 本仓库不包含软件本体字节码（freight_core.pyc / freight_gui.pyc）。
+- 实际使用时需自行提供该软件的字节码目录（通过环境变量 FREIGHT_VENDOR_DIR 指定，默认 ./vendor）。
 """
 import marshal
 import os
