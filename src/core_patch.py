@@ -37,7 +37,7 @@ def log(msg):
 
 
 def load_core(path):
-    """按路径加载外部 freight_core 字节码模块（本公开仓不包含第三方 .pyc 文件）。"""
+    """按路径加载外部 freight_core 字节码模块（本公开仓不包含软件本体 .pyc 文件）。"""
     core = types.ModuleType('freight_core')
     core.__dict__['__name__'] = 'freight_core'
     with open(path, 'rb') as f:
