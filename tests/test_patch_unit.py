@@ -1,4 +1,4 @@
-"""补丁核心纯逻辑离线单元测试（不依赖第三方专有字节码与真实账单）。"""
+"""补丁核心纯逻辑离线单元测试（不依赖软件本体字节码与真实账单）。"""
 import sys
 import unittest
 from pathlib import Path
